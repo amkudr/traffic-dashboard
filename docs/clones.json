@@ -1,7 +1,7 @@
 {
   "surf-tracker": {
-    "count": 183,
-    "uniques": 114,
+    "count": 184,
+    "uniques": 115,
     "clones": [
       {
         "timestamp": "2026-06-29T00:00:00Z",
@@ -815,6 +815,11 @@
       },
       {
         "timestamp": "2026-12-08T00:00:00Z",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "timestamp": "2026-12-09T00:00:00Z",
         "count": 1,
         "uniques": 1
       }
@@ -1638,12 +1643,17 @@
         "timestamp": "2026-12-08T00:00:00Z",
         "count": 0,
         "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-09T00:00:00Z",
+        "count": 0,
+        "uniques": 0
       }
     ]
   },
   "Public-transport-network": {
-    "count": 61,
-    "uniques": 54,
+    "count": 62,
+    "uniques": 55,
     "clones": [
       {
         "timestamp": "2026-06-29T00:00:00Z",
@@ -2459,6 +2469,11 @@
         "timestamp": "2026-12-08T00:00:00Z",
         "count": 0,
         "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-09T00:00:00Z",
+        "count": 1,
+        "uniques": 1
       }
     ]
   },
@@ -3278,6 +3293,11 @@
       },
       {
         "timestamp": "2026-12-08T00:00:00Z",
+        "count": 0,
+        "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-09T00:00:00Z",
         "count": 0,
         "uniques": 0
       }

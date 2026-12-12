@@ -1,7 +1,7 @@
 {
   "surf-tracker": {
-    "count": 184,
-    "uniques": 115,
+    "count": 186,
+    "uniques": 117,
     "clones": [
       {
         "timestamp": "2026-06-29T00:00:00Z",
@@ -822,12 +822,22 @@
         "timestamp": "2026-12-09T00:00:00Z",
         "count": 1,
         "uniques": 1
+      },
+      {
+        "timestamp": "2026-12-10T00:00:00Z",
+        "count": 0,
+        "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-11T00:00:00Z",
+        "count": 2,
+        "uniques": 2
       }
     ]
   },
   "Star-Wars-Simulator": {
-    "count": 49,
-    "uniques": 42,
+    "count": 50,
+    "uniques": 43,
     "clones": [
       {
         "timestamp": "2026-06-29T00:00:00Z",
@@ -1648,12 +1658,22 @@
         "timestamp": "2026-12-09T00:00:00Z",
         "count": 0,
         "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-10T00:00:00Z",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "timestamp": "2026-12-11T00:00:00Z",
+        "count": 0,
+        "uniques": 0
       }
     ]
   },
   "Public-transport-network": {
-    "count": 62,
-    "uniques": 55,
+    "count": 63,
+    "uniques": 56,
     "clones": [
       {
         "timestamp": "2026-06-29T00:00:00Z",
@@ -2474,12 +2494,22 @@
         "timestamp": "2026-12-09T00:00:00Z",
         "count": 1,
         "uniques": 1
+      },
+      {
+        "timestamp": "2026-12-10T00:00:00Z",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "timestamp": "2026-12-11T00:00:00Z",
+        "count": 0,
+        "uniques": 0
       }
     ]
   },
   "Google-Project": {
-    "count": 34,
-    "uniques": 30,
+    "count": 36,
+    "uniques": 32,
     "clones": [
       {
         "timestamp": "2026-06-29T00:00:00Z",
@@ -3300,6 +3330,16 @@
         "timestamp": "2026-12-09T00:00:00Z",
         "count": 0,
         "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-10T00:00:00Z",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "timestamp": "2026-12-11T00:00:00Z",
+        "count": 1,
+        "uniques": 1
       }
     ]
   }

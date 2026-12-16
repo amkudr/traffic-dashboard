@@ -842,12 +842,22 @@
         "timestamp": "2026-12-13T00:00:00Z",
         "count": 0,
         "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-14T00:00:00Z",
+        "count": 0,
+        "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-15T00:00:00Z",
+        "count": 0,
+        "uniques": 0
       }
     ]
   },
   "Star-Wars-Simulator": {
-    "count": 19,
-    "uniques": 18,
+    "count": 20,
+    "uniques": 19,
     "views": [
       {
         "timestamp": "2026-06-29T00:00:00Z",
@@ -1686,6 +1696,16 @@
       },
       {
         "timestamp": "2026-12-13T00:00:00Z",
+        "count": 0,
+        "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-14T00:00:00Z",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "timestamp": "2026-12-15T00:00:00Z",
         "count": 0,
         "uniques": 0
       }
@@ -2534,6 +2554,16 @@
         "timestamp": "2026-12-13T00:00:00Z",
         "count": 0,
         "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-14T00:00:00Z",
+        "count": 0,
+        "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-15T00:00:00Z",
+        "count": 0,
+        "uniques": 0
       }
     ]
   },
@@ -3378,6 +3408,16 @@
       },
       {
         "timestamp": "2026-12-13T00:00:00Z",
+        "count": 0,
+        "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-14T00:00:00Z",
+        "count": 0,
+        "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-15T00:00:00Z",
         "count": 0,
         "uniques": 0
       }

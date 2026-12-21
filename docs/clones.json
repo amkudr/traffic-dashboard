@@ -872,6 +872,11 @@
         "timestamp": "2026-12-19T00:00:00Z",
         "count": 0,
         "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-20T00:00:00Z",
+        "count": 0,
+        "uniques": 0
       }
     ]
   },
@@ -1748,12 +1753,17 @@
         "timestamp": "2026-12-19T00:00:00Z",
         "count": 0,
         "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-20T00:00:00Z",
+        "count": 0,
+        "uniques": 0
       }
     ]
   },
   "Public-transport-network": {
-    "count": 66,
-    "uniques": 59,
+    "count": 67,
+    "uniques": 60,
     "clones": [
       {
         "timestamp": "2026-06-29T00:00:00Z",
@@ -2624,6 +2634,11 @@
         "timestamp": "2026-12-19T00:00:00Z",
         "count": 0,
         "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-20T00:00:00Z",
+        "count": 1,
+        "uniques": 1
       }
     ]
   },
@@ -3498,6 +3513,11 @@
       },
       {
         "timestamp": "2026-12-19T00:00:00Z",
+        "count": 0,
+        "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-20T00:00:00Z",
         "count": 0,
         "uniques": 0
       }

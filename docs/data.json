@@ -872,6 +872,11 @@
         "timestamp": "2026-12-19T00:00:00Z",
         "count": 0,
         "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-20T00:00:00Z",
+        "count": 0,
+        "uniques": 0
       }
     ]
   },
@@ -1746,6 +1751,11 @@
       },
       {
         "timestamp": "2026-12-19T00:00:00Z",
+        "count": 0,
+        "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-20T00:00:00Z",
         "count": 0,
         "uniques": 0
       }
@@ -2624,6 +2634,11 @@
         "timestamp": "2026-12-19T00:00:00Z",
         "count": 0,
         "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-20T00:00:00Z",
+        "count": 0,
+        "uniques": 0
       }
     ]
   },
@@ -3498,6 +3513,11 @@
       },
       {
         "timestamp": "2026-12-19T00:00:00Z",
+        "count": 0,
+        "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-20T00:00:00Z",
         "count": 0,
         "uniques": 0
       }
